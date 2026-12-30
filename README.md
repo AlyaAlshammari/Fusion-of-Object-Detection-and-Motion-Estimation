@@ -53,7 +53,7 @@ Download from the [official KITTI website](http://www.cvlibs.net/datasets/kitti/
 ## 👤 Author
 
 * **Alya Monif**
-* Project for: *\CS730*
+* Project for: *KAU CS 730: Computer Vision Course*
 
 ## 📜 License
 
